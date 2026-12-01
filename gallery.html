@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Gallery | Jing-Yuan Wang</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+            line-height: 1.7;
+            background: #f4f6fb;
+            color: #222;
+        }
+
+        header {
+            background: linear-gradient(135deg, #35424a, #4c6672);
+            color: white;
+            text-align: center;
+            padding: 38px 18px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 2.6rem);
+        }
+
+        .home-link {
+            color: white;
+            display: inline-block;
+            margin-top: 8px;
+            text-underline-offset: 0.2em;
+        }
+
+        main {
+            max-width: 948px;
+            margin: 24px auto;
+            padding: 26px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+            gap: 20px;
+        }
+
+        .gallery-grid figure {
+            margin: 0;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .gallery-grid img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .gallery-grid figcaption {
+            padding: 10px 14px;
+        }
+
+        .gallery-empty {
+            margin: 0;
+            text-align: center;
+            color: #555;
+        }
+
+        .gallery-grid:has(figure) + .gallery-empty {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Art Gallery</h1>
+        <a class="home-link" href="index.html">Back to homepage</a>
+    </header>
+    <main>
+        <div class="gallery-grid">
+            <!-- Add one figure per artwork, with an image and an optional caption. -->
+        </div>
+        <p class="gallery-empty">Handmade pieces and drawings coming soon.</p>
+    </main>
+</body>
+</html>
