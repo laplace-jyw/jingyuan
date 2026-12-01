@@ -38,6 +38,18 @@
             padding: 26px;
         }
 
+        .gallery-category + .gallery-category {
+            margin-top: 28px;
+        }
+
+        .gallery-category h2 {
+            margin: 0 0 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e0e4ec;
+            color: #35424a;
+            font-size: 1.25rem;
+        }
+
         .gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
@@ -63,7 +75,6 @@
 
         .gallery-empty {
             margin: 0;
-            text-align: center;
             color: #555;
         }
 
@@ -78,10 +89,27 @@
         <a class="home-link" href="index.html">Back to homepage</a>
     </header>
     <main>
-        <div class="gallery-grid">
-            <!-- Add one figure per artwork, with an image and an optional caption. -->
-        </div>
-        <p class="gallery-empty">Handmade pieces and drawings coming soon.</p>
+        <!-- Add one figure per artwork to its category grid, with an image and an optional caption. -->
+        <section class="gallery-category" aria-labelledby="paintings">
+            <h2 id="paintings">Paintings</h2>
+            <div class="gallery-grid"></div>
+            <p class="gallery-empty">Paintings coming soon.</p>
+        </section>
+        <section class="gallery-category" aria-labelledby="crochet">
+            <h2 id="crochet">Crochet</h2>
+            <div class="gallery-grid"></div>
+            <p class="gallery-empty">Crochet pieces coming soon.</p>
+        </section>
+        <section class="gallery-category" aria-labelledby="clay">
+            <h2 id="clay">Clay</h2>
+            <div class="gallery-grid"></div>
+            <p class="gallery-empty">Clay pieces coming soon.</p>
+        </section>
+        <section class="gallery-category" aria-labelledby="other-works">
+            <h2 id="other-works">Other Works</h2>
+            <div class="gallery-grid"></div>
+            <p class="gallery-empty">More work coming soon.</p>
+        </section>
     </main>
 </body>
 </html>
